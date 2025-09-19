@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Full-stack project management tool",
   "scripts": {
-    "build": "cd frontend && npm install && npm run build",
-    "start": "cd backend && npm start",
-    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "node init && cd frontend && npm install && npm run build",
+    "start": "node init && cd backend && npm start",
+    "dev": "node init && concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
     "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
   },
   "devDependencies": {
